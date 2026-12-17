@@ -81,9 +81,15 @@ export default function Hero() {
               </h2>
             </Reveal>
 
+            <Reveal variant="up" delay={270}>
+              <p className="mt-4 text-xs font-medium uppercase tracking-[0.24em] text-sky-200 sm:text-sm">
+                AI Applications &amp; Agents · FinTech · Full Stack
+              </p>
+            </Reveal>
+
             <Reveal variant="up" delay={320}>
               <p className="mt-6 max-w-2xl text-sm leading-7 text-slate-300 sm:text-base md:text-lg md:leading-8">
-                I design and build scalable fintech systems, payment platforms, and real-world applications, with a strong focus on product thinking, clean architecture, and production-ready execution across web and mobile platforms.
+                Nearly 4 years designing and delivering scalable web, mobile, and enterprise applications across fintech, B2B, and AI-driven domains, from payment platforms and event-driven microservices to LLM-powered document intelligence and AI agent workflows.
               </p>
             </Reveal>
 

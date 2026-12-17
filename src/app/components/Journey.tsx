@@ -2,11 +2,11 @@ import Reveal from "./Reveal";
 
 const journeyItems = [
   {
-    year: "Current",
-    title: "Product-focused Full Stack Developer & Technical Lead",
-    org: "moneyverse.ai",
+    year: "Apr 2024 - Present",
+    title: "Full Stack Developer & Technical Lead",
+    org: "Moneyverse Pte. Ltd. · Bengaluru",
     description:
-      "Building product and platform systems across digital payments, reusable KYC, blockchain-backed identity, and scalable infrastructure that connects traditional finance with decentralized networks.",
+      "Leading end-to-end delivery of fintech, B2B, and enterprise products across web and mobile: backend services with Django, DRF, and FastAPI; microservices and event-driven workflows with Kafka, PostgreSQL, CockroachDB, and Redis; payment gateway, reconciliation, and cross-border flows; Sui and Stellar wallet workflows; and LLM-powered document processing and workflow automation.",
   },
   {
     year: "Previously",
@@ -20,7 +20,7 @@ const journeyItems = [
     title: "B.Tech in Electrical and Electronics Engineering",
     org: "Aditya Engineering College",
     description:
-      "Built an engineering mindset grounded in systems thinking, analytical problem solving, and disciplined execution.",
+      "Graduated with a CGPA of 7.2/10, building an engineering mindset grounded in systems thinking, analytical problem solving, and disciplined execution.",
   },
   {
     year: "2016 - 2018",
@@ -52,14 +52,14 @@ export default function Journey() {
           <h2 className="mt-4 sm:mt-5 text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-semibold tracking-tight text-white">
             From foundations to{" "}
             <span className="text-transparent bg-clip-text bg-linear-to-r from-sky-300 to-violet-300">
-              fintech platform work
+              fintech and AI platforms
             </span>
             .
           </h2>
           <p className="mt-5 sm:mt-6 text-sm sm:text-base md:text-lg leading-7 sm:leading-8 text-slate-400">
             A quick view of the path from engineering foundations to building
-            modern product systems across financial infrastructure and trust-led
-            workflows.
+            modern product systems across financial infrastructure and
+            AI-driven workflows.
           </p>
         </Reveal>
 

@@ -9,9 +9,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Amarthi Manikrishna | Full-Stack Developer",
+  title: "Amarthi Manikrishna | Full Stack Developer · AI Applications & Agents · FinTech",
   description:
-    "Portfolio of Amarthi Manikrishna, a full-stack developer building product-led experiences across fintech, blockchain, mobile, and AI.",
+    "Portfolio of Amarthi Manikrishna, a Full Stack Developer and Technical Lead with nearly 4 years of experience building scalable fintech, B2B, and AI-driven applications with Python, FastAPI, Django, React, and Next.js.",
   icons: {
     icon: "/favicon.png",
     apple: "/apple-icon.png",
