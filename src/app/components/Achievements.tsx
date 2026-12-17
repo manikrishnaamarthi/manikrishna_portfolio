@@ -1,7 +1,10 @@
 import {
   Award,
+  Bot,
   Brain,
   Cloud,
+  Globe,
+  Workflow,
   PenTool,
   Shield,
   Smartphone,
@@ -39,9 +42,31 @@ const achievements: Array<{
   },
   {
     icon: Brain,
-    title: "AI Workflow Integration",
-    description: "Integrated AI workflows into production applications.",
-    category: "Artificial Intelligence",
+    title: "LLM Document Intelligence",
+    description:
+      "Built an AI-powered document processing system that turns business documents into structured data using OCR, LLMs, and prompt-engineered outputs.",
+    category: "Generative AI",
+  },
+  {
+    icon: Bot,
+    title: "AI-Assisted Procurement",
+    description:
+      "Contributed AI-assisted vendor matching and predictive procurement insights to a live maritime procurement platform.",
+    category: "AI Agents",
+  },
+  {
+    icon: Globe,
+    title: "Cross-Border Payment Flows",
+    description:
+      "Integrated payment gateways and built transaction, reconciliation, and cross-border payment workflows.",
+    category: "FinTech",
+  },
+  {
+    icon: Workflow,
+    title: "Event-Driven Microservices",
+    description:
+      "Designed microservices and event-driven backend workflows with Kafka, PostgreSQL, CockroachDB, and Redis.",
+    category: "Architecture",
   },
   {
     icon: Wrench,
@@ -58,10 +83,10 @@ const achievements: Array<{
   },
   {
     icon: Award,
-    title: "Developer to Product Leader",
+    title: "Developer to Technical Lead",
     description:
-      "Grew from individual contributor work into broader product ownership.",
-    category: "Career Growth",
+      "Grew from individual contributor work into leading end-to-end product delivery, client collaboration, and production releases.",
+    category: "Leadership",
   },
 ];
 
@@ -94,7 +119,7 @@ export default function Achievements() {
           </h2>
           <p className="mt-5 sm:mt-6 text-sm sm:text-base md:text-lg leading-7 sm:leading-8 text-slate-400">
             Outcomes that reflect execution quality across engineering, design,
-            cloud delivery, AI integrations, and team responsibility.
+            cloud delivery, generative AI, fintech, and technical leadership.
           </p>
         </Reveal>
 

@@ -27,8 +27,9 @@ export default function Footer() {
                   Amarthi Manikrishna
                 </h3>
                 <p className="mt-3 sm:mt-4 max-w-2xl text-xs sm:text-sm md:text-base leading-6 sm:leading-8 text-slate-400">
-                  Full-stack developer building product-led experiences across
-                  fintech, blockchain, mobile, and AI.
+                  Full Stack Developer &amp; Technical Lead building fintech, B2B,
+                  and AI-driven applications, from APIs and microservices to
+                  LLM-powered workflows.
                 </p>
               </div>
 

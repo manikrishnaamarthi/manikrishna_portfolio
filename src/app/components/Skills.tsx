@@ -2,49 +2,96 @@ import Reveal from "./Reveal";
 
 const skillCategories = [
   {
-    title: "Frontend",
+    title: "Generative AI and AI Engineering",
     description:
-      "Interfaces that feel polished, responsive, and production-ready across web and mobile.",
-    items: ["React", "Next.js", "React Native", "Android", "iOS", "TypeScript"],
+      "LLM-powered applications, agents, and document intelligence built for real product workflows.",
+    items: [
+      "LLM Integration",
+      "Prompt Engineering",
+      "AI Agents",
+      "Function / Tool Calling",
+      "Structured Outputs",
+      "RAG",
+      "Embeddings",
+      "Vector Databases",
+      "Semantic Search",
+      "OCR & Document Processing",
+      "Workflow Automation",
+    ],
   },
   {
     title: "Backend and APIs",
     description:
-      "Scalable services, clean API design, backend reliability, and production delivery discipline.",
+      "Scalable services, clean API design, asynchronous processing, and third-party integrations.",
     items: [
+      "Python",
       "FastAPI",
       "Django",
-      "Python",
-      "RESTful APIs",
-      "Redis",
-      "Event-Driven Patterns",
+      "Django REST Framework",
+      "Node.js",
+      "REST APIs",
+      "Webhooks",
+      "Async Processing",
     ],
   },
   {
-    title: "Blockchain and Wallet Systems",
+    title: "Frontend and Mobile",
     description:
-      "Practical blockchain exploration built around wallet flows, token movement, and secure transaction models.",
+      "Responsive interfaces that feel polished and production-ready across web and mobile.",
     items: [
-      "Sui",
-      "Stellar",
-      "Wallet Interactions",
-      "Token Transfers",
-      "Secure Transaction Models",
+      "React.js",
+      "Next.js",
+      "TypeScript",
+      "JavaScript",
+      "React Native (Android & iOS)",
+      "Tailwind CSS",
     ],
   },
   {
-    title: "Cloud and Tools",
+    title: "Architecture and Data",
     description:
-      "Deployment, infrastructure, databases, and team tooling that keep releases moving.",
+      "Distributed, event-driven systems and the data layers that keep them reliable.",
     items: [
+      "Microservices",
+      "Distributed Systems",
+      "Event-Driven Systems",
+      "System Design",
+      "Kafka",
       "PostgreSQL",
       "CockroachDB",
-      "Docker",
+      "Redis",
+      "Firebase",
+    ],
+  },
+  {
+    title: "FinTech and Blockchain",
+    description:
+      "Payment, transaction, and wallet systems built for accuracy and traceability.",
+    items: [
+      "Payment Gateways",
+      "Transaction Systems",
+      "Cross-border Payments",
+      "Ledger Workflows",
+      "Sui",
+      "Stellar",
+      "Move",
+      "Wallet Integrations",
+      "NFT Workflows",
+    ],
+  },
+  {
+    title: "Cloud, DevOps and Tools",
+    description:
+      "Deployment, infrastructure, security, and team tooling that keep releases moving.",
+    items: [
+      "AWS",
       "GCP",
-      "Infrastructure Setup",
-      "Git",
-      "Production Deployment",
+      "Docker",
+      "CI/CD",
+      "Vercel",
+      "Git & GitHub",
       "Postman",
+      "JWT Authentication",
     ],
   },
 ];
@@ -68,13 +115,13 @@ export default function Skills() {
             .
           </h2>
           <p className="mt-5 sm:mt-6 text-sm sm:text-base md:text-lg leading-7 sm:leading-8 text-slate-400">
-            The stack I rely on to build product-focused fintech, B2B, and
-            real-time systems across web, mobile, backend infrastructure, and
-            blockchain exploration.
+            The stack I rely on to build fintech, B2B, and AI-driven products
+            across backend services, web and mobile, generative AI, cloud
+            infrastructure, and blockchain.
           </p>
         </Reveal>
 
-        <div className="mt-12 sm:mt-14 grid gap-4 sm:gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-12 sm:mt-14 grid gap-4 sm:gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
           {skillCategories.map((category, index) => (
             <Reveal
               key={category.title}

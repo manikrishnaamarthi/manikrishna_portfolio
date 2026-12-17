@@ -1,8 +1,8 @@
 import {
   Blocks,
+  Brain,
   Code,
   Landmark,
-  Smartphone,
   type LucideIcon,
 } from "lucide-react";
 import Image from "next/image";
@@ -15,34 +15,36 @@ const highlights: Array<{
 }> = [
   {
     icon: Blocks,
-    title: "Product and Architecture",
+    title: "Technical Leadership and Delivery",
     description:
-      "Translating business requirements into reliable architecture, workflows, and production-ready systems.",
+      "Turning business goals and client requirements into API designs, workflows, and delivery plans, then shipping them to production.",
+  },
+  {
+    icon: Brain,
+    title: "Generative AI and Agents",
+    description:
+      "LLM integration, prompt engineering, RAG, structured outputs, tool calling, and intelligent document processing.",
   },
   {
     icon: Landmark,
     title: "FinTech and Transaction Systems",
     description:
-      "Payments, financial data systems, transaction processing, and cross-border flows built for accuracy and traceability.",
+      "Payment gateways, transaction processing, reconciliation, ledger workflows, and cross-border payments.",
   },
   {
     icon: Code,
-    title: "Full-Stack Platforms",
+    title: "Full-Stack, Mobile and Blockchain",
     description:
-      "FastAPI, Django, React, Next.js, PostgreSQL, CockroachDB, Redis, and practical full-stack delivery.",
-  },
-  {
-    icon: Smartphone,
-    title: "Mobile and Blockchain",
-    description:
-      "React Native apps for Android and iOS, plus hands-on work with Sui, Stellar, wallet flows, and token transfers.",
+      "FastAPI, Django, React, Next.js, React Native, Kafka, PostgreSQL, plus wallet workflows on Sui and Stellar.",
   },
 ];
 
 const focusAreas = [
+  "AI Agents & LLM Apps",
+  "Document Intelligence",
   "Payments Platforms",
-  "Financial Data Systems",
   "Cross-Border Flows",
+  "Microservices & Event-Driven Systems",
   "Web and Mobile Platforms",
   "Blockchain and Wallets",
 ];
@@ -86,11 +88,10 @@ export default function About() {
                   Designing systems that scale, perform, and deliver in production.
                 </h3>
                 <p className="mt-4 sm:mt-5 max-w-2xl text-sm sm:text-base leading-7 sm:leading-8 text-slate-300">
-                  I&apos;m a product-focused technical architect with hands-on
-                  experience building scalable fintech, B2B, and real-time
-                  platforms. My work sits at the intersection of product and
-                  engineering, translating business requirements into reliable,
-                  scalable systems.
+                  I&apos;m a Full Stack Developer and Technical Lead at
+                  Moneyverse with nearly 4 years of experience designing,
+                  developing, and delivering scalable web and enterprise
+                  applications across fintech, B2B, and AI-driven domains.
                 </p>
               </div>
             </Reveal>
@@ -101,16 +102,16 @@ export default function About() {
               <div className="grid gap-8 xl:grid-cols-[minmax(0,1fr)_minmax(260px,320px)] xl:gap-10">
                 <div className="space-y-4 sm:space-y-5">
                   <p className="text-sm sm:text-base leading-7 sm:leading-8 text-slate-400">
-                    My focus is on translating business requirements into reliable systems—covering architecture, workflows, and production-ready execution. I work across the full lifecycle, from system design and implementation to deployment and operational readiness.
+                    I lead products end to end, from technical planning and API design through implementation and production release. I work directly with clients and stakeholders, translate business goals into practical technical plans, and coordinate engineering decisions, integrations, and deployments.
                   </p>
                   <p className="text-sm sm:text-base leading-7 sm:leading-8 text-slate-400">
-                    I’ve built and contributed to platforms involving payments, financial data systems, transaction processing, booking and availability systems, and cross-border flows—where accuracy, traceability, and reliability are critical.
+                    My core stack is Python, Django REST Framework, and FastAPI on the backend, with React.js, Next.js, TypeScript, and React Native (Android &amp; iOS) on the frontend. I build RESTful APIs, microservices, and event-driven systems with Kafka, PostgreSQL, CockroachDB, and Redis, deployed on AWS and GCP.
                   </p>
                   <p className="text-sm sm:text-base leading-7 sm:leading-8 text-slate-400">
-                    On the technical side, I work with FastAPI, Django, PostgreSQL, CockroachDB, Redis, React, Next.js, and React Native (Android & iOS). I’ve also worked with blockchain systems including Sui and Stellar, building wallet flows, token transfers, and secure transaction models.
+                    On the AI side, I build Generative AI applications: LLM integration, prompt engineering, RAG, structured outputs, and AI agent workflows, including intelligent document processing that turns business documents into structured, usable data.
                   </p>
                   <p className="text-sm sm:text-base leading-7 sm:leading-8 text-slate-400">
-                    I care about building systems that are practical, scalable, and aligned with real-world use cases—not just technically sound, but production-ready.
+                    I&apos;ve also integrated payment gateways, transaction processing, reconciliation, and cross-border payment flows, and built wallet and token-transfer workflows on Sui and Stellar. I focus on reliable, maintainable, production-ready solutions that keep engineering aligned with business goals.
                   </p>
                 </div>
 

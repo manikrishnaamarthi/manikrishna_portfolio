@@ -4,10 +4,13 @@ import { AnimatePresence, motion } from "framer-motion";
 import {
   ArrowLeft,
   ArrowUpRight,
+  CalendarClock,
   DollarSign,
-  HandCoins,
-  Shield,
-  Smartphone,
+  FileText,
+  Globe,
+  Landmark,
+  Ship,
+  Wallet,
   X,
   type LucideIcon,
 } from "lucide-react";
@@ -26,170 +29,177 @@ type Project = {
   category: string;
   accent: string;
   span: string;
+  website?: string;
 };
 
 const projects: Project[] = [
   {
-    id: "tradedge-platform",
+    id: "document-intelligence",
+    title: "AI-Powered Document Intelligence System",
+    description:
+      "An LLM-powered application that extracts and structures information from business documents for automated downstream workflows.",
+    longDescription:
+      "Developed an AI-powered document processing application that extracts and structures information from business documents. Uploaded documents flow through ingestion and text-extraction pipelines, then LLMs interpret document context and return structured information that feeds downstream application workflows. Prompt engineering shapes model instructions and structured outputs around exactly what the application needs, while validation, error handling, and human-review workflows keep quality high and handle exceptions.",
+    icon: FileText,
+    technologies: [
+      "Python",
+      "FastAPI",
+      "LLM APIs",
+      "OCR",
+      "Django",
+      "Prompt Engineering",
+      "PostgreSQL",
+    ],
+    features: [
+      "LLM-driven structured data extraction",
+      "Document ingestion and OCR text extraction",
+      "Prompt-engineered structured outputs",
+      "Validation and human-review workflows",
+      "FastAPI / Django backend APIs",
+    ],
+    status: "AI Application",
+    category: "Generative AI",
+    accent: "236, 72, 153",
+    span: "md:col-span-2 md:row-span-1",
+  },
+  {
+    id: "edge-native-financial-platform",
     title: "Edge-Native Financial Platform",
     description:
-      "A financial operating system for traders to manage payments, financial data, and compliance in one place.",
+      "A financial operating system for traders, integrating with Xflow APIs for payments, receivables, and compliance.",
     longDescription:
-      "Architecting a cross-border financial platform using Xflow APIs, designed as a unified system for managing payments, receivables, financial data, and compliance workflows. The platform acts as a financial operating system for traders, enabling structured payment flows, system-level financial tracking, and integration with external financial services. Focused on scalability, modular architecture, and real-world financial workflows.",
-    icon: Shield,
+      "Working on a financial operating system for traders built on Xflow API integrations. Designed payment, receivables, and compliance-oriented backend workflows to support financial operations, planned a scalable microservices architecture and cloud deployment approach for modular product development, and built cross-border transaction workflows and backend integrations aligned with product requirements.",
+    icon: Landmark,
     technologies: [
       "FastAPI",
       "PostgreSQL",
       "GCP",
       "Xflow APIs",
       "Microservices",
+      "Django REST Framework",
       "React",
       "Next.js",
-      "cockroach db"
     ],
     features: [
-      "Cross-border payment integration (Xflow)",
-      "Financial data and transaction management",
-      "Receivables and payout workflows",
-      "Compliance-aware system design",
-      "Microservices-based architecture",
+      "Cross-border transaction workflows (Xflow)",
+      "Payment and receivables workflows",
+      "Compliance-oriented backend design",
+      "Microservices architecture on GCP",
     ],
     status: "In Development",
     category: "FinTech",
     accent: "99, 102, 241",
-    span: "md:col-span-2 md:row-span-1",
+    span: "md:col-span-1 md:row-span-1",
+    website: "https://www.mvbook.moneyverse.ai/",
+  },
+  {
+    id: "oceanorder",
+    title: "OceanOrder – AI-Powered Maritime Procurement",
+    description:
+      "An AI-driven procurement platform for sourcing ship spares, marine equipment, and essential supplies.",
+    longDescription:
+      "Contributed to an AI-driven maritime procurement platform designed to streamline sourcing of ship spares, marine equipment, and essential supplies. Worked on intelligent requisition workflows, AI-assisted vendor matching, and predictive procurement insights; supported quotation comparison, historical price analysis, and multi-vendor selection; and integrated procurement and logistics workflows including shipment tracking, vendor communication, and invoice management, improving efficiency, pricing transparency, and end-to-end supply-chain visibility.",
+    icon: Ship,
+    technologies: [
+      "FastAPI",
+      "AI Agents",
+      "PostgreSQL",
+      "API Integrations",
+      "Django REST Framework",
+      "React",
+      "Next.js",
+    ],
+    features: [
+      "Intelligent requisition workflows",
+      "AI-assisted vendor matching",
+      "Predictive procurement insights",
+      "Quotation comparison and price history",
+      "Shipment tracking and invoice management",
+    ],
+    status: "Live",
+    category: "AI Agents",
+    accent: "59, 130, 246",
+    span: "md:col-span-2 xl:row-span-2",
+    website: "https://app2.0.oceanorder.ai/",
   },
   {
     id: "b2b-payments-platform",
     title: "B2B Payments Platform",
     description:
-      "A scalable platform for handling business payments through API integrations and transaction orchestration.",
+      "A business payments platform built around external API integrations, transaction orchestration, and secure payment flows.",
     longDescription:
-      "Designed and built a B2B payments platform focused on handling business transactions through external API integrations. The system manages end-to-end payment flows including initiation, processing, tracking, and system-level orchestration. Emphasis was placed on building a scalable backend capable of handling high-volume financial operations with reliability and structured transaction handling.",
+      "Built a B2B payment platform around external API integrations and business payment workflows. Developed transaction orchestration and secure payment flows to coordinate processing across integrated services, designed backend services for reliable payment processing and structured transaction handling, and contributed across backend APIs and frontend components to deliver the connected product experience.",
     icon: DollarSign,
     technologies: [
       "FastAPI",
-      "PostgreSQL",
+      "CockroachDB",
       "API Integrations",
-      "Distributed Systems",
+      "Django REST Framework",
       "React",
       "Next.js",
     ],
     features: [
-      "End-to-end payment flow orchestration",
-      "External API integrations for payments",
-      "Transaction lifecycle management",
-      "Scalable backend architecture",
-      "Secure financial data handling",
+      "Transaction orchestration",
+      "Secure payment flows",
+      "Reliable payment processing services",
+      "Structured transaction handling",
     ],
     status: "Production Ready",
     category: "FinTech",
     accent: "34, 197, 94",
-    span: "md:col-span-1 md:row-span-1",
-  },
-  {
-    id: "wellness-booking",
-    title: "Regenerative Wellness Booking App",
-    description:
-      "A 60-day therapy booking product with smart scheduling, progress tracking, and real-time updates.",
-    longDescription:
-      "A comprehensive wellness booking mobile application designed around long-running therapy journeys. The product combines a user-friendly booking flow, scheduling logic, therapist coordination, and real-time updates to support a structured 60-day care experience.",
-    icon: Smartphone,
-    technologies: [
-      "React Native",
-      "Django",
-      "GCP",
-      "Real-time Database",
-      "React",
-      "Next.js",
-    ],
-    features: [
-      "60-day therapy program management",
-      "Smart session scheduling algorithm",
-      "Real-time notifications and updates",
-      "User progress tracking",
-      "Therapist dashboard",
-    ],
-    status: "",
-    category: "Mobile App",
-    accent: "59, 130, 246",
-    span: "md:col-span-2 xl:row-span-2",
-  },
-  {
-    id: "blockchain-kyc",
-    title: "Blockchain KYC Platform",
-    description:
-      "Secure identity verification powered by SUI blockchain and advanced authentication layers.",
-    longDescription:
-      "A secure identity and compliance platform built around blockchain-backed verification workflows. The system combines decentralized verification ideas with practical product needs like authentication, document safety, compliance visibility, and user trust.",
-    icon: Shield,
-    technologies: [
-      "React Native",
-      "Django",
-      "SUI Blockchain",
-      "React",
-      "Next.js",
-      "Move Language",
-    ],
-    features: [
-      "Decentralized identity verification",
-      "JWT authentication system",
-      "Fiat-to-NFT minting logic",
-      "Secure document storage",
-      "Compliance dashboard",
-    ],
-    status: "",
-    category: "Blockchain",
-    accent: "168, 85, 247",
     span: "md:col-span-1 xl:row-span-2",
   },
   {
-    id: "stablecoin-payments",
-    title: "Stablecoin Payment Platform",
+    id: "real-time-booking",
+    title: "Real-Time Booking Platform",
     description:
-      "High-performance transaction experience optimized for speed, scale, and low-cost transfers.",
+      "Booking and availability features with concurrent transaction handling across web and mobile.",
     longDescription:
-      "A fintech platform focused on stablecoin transactions, built to balance speed, security, and a reliable payment workflow. The experience centers on usability while still supporting wallet connectivity, transaction records, and scalable backend handling.",
-    icon: DollarSign,
-    technologies: ["React", "Django", "Blockchain APIs", "React.js", "Next.js"],
-    features: [
-      "Send and receive stablecoins",
-      "Multi-wallet integration",
-      "Transaction history",
-      "Low-cost processing",
-      "Advanced security protocols",
+      "Developed booking and availability features, including backend workflows for managing real-time availability. Worked on concurrent transaction handling to support booking operations where multiple users interact with the same availability, and built scalable backend workflows alongside responsive frontend interfaces for web and mobile experiences.",
+    icon: CalendarClock,
+    technologies: [
+      "React",
+      "Next.js",
+      "React Native",
+      "TypeScript",
+      "PostgreSQL",
+      "Django REST Framework",
     ],
-    status: "Production Ready",
-    category: "FinTech",
+    features: [
+      "Real-time availability management",
+      "Concurrent booking transaction handling",
+      "Web and mobile experiences",
+    ],
+    status: "",
+    category: "Web & Mobile",
     accent: "14, 165, 233",
     span: "md:col-span-1 md:row-span-1",
   },
   {
-    id: "p2p-lending",
-    title: "P2P Lending Platform",
+    id: "blockchain-wallet",
+    title: "Blockchain & Wallet Platform",
     description:
-      "A lending product connecting borrowers and lenders through secure, transparent flows.",
+      "Wallet and token-transfer workflows on Sui and Stellar, connected to application services across web and mobile.",
     longDescription:
-      "A peer-to-peer lending application designed to streamline direct borrower-lender interaction. The product explores smarter credit workflows, secure agreements, transparent repayment visibility, and stronger trust throughout the lending lifecycle.",
-    icon: HandCoins,
+      "Built blockchain-based wallet and token-transfer workflows using Sui and Stellar. Worked on decentralized transaction flows and backend integrations connecting blockchain operations with application services, and contributed to web and mobile application experiences for wallet-related functionality.",
+    icon: Wallet,
     technologies: [
-      "React Native",
-      "Node.js",
-      "CockroachDB",
-      "Django",
+      "Sui",
+      "Stellar",
+      "Move",
+      "REST APIs",
       "React",
       "Next.js",
+      "React Native",
     ],
     features: [
-      "Direct borrower-lender matching",
-      "Automated credit scoring",
-      "Secure loan agreements via smart contracts",
-      "Real-time payment tracking",
-      "Dispute resolution system",
+      "Wallet and token-transfer workflows",
+      "Decentralized transaction flows",
+      "Blockchain-to-backend integrations",
     ],
     status: "",
-    category: "FinTech",
-    accent: "245, 158, 11",
+    category: "Blockchain",
+    accent: "168, 85, 247",
     span: "md:col-span-1 md:row-span-1",
   },
 ];
@@ -241,8 +251,9 @@ export default function Projects() {
             .
           </h2>
           <p className="mt-5 sm:mt-6 text-sm sm:text-base md:text-lg leading-7 sm:leading-8 text-slate-400">
-            Mobile, blockchain, fintech, and platform work shaped by real-world
-            product constraints rather than demo-only engineering.
+            Generative AI, fintech, procurement, booking, and blockchain work
+            shaped by real-world product constraints rather than demo-only
+            engineering.
           </p>
         </Reveal>
 
@@ -411,6 +422,18 @@ export default function Projects() {
                             <p className="mt-2 sm:mt-4 text-xs sm:text-sm font-medium uppercase tracking-[0.22em] text-slate-300">
                               {selectedProject.status}
                             </p>
+                          ) : null}
+                          {selectedProject.website ? (
+                            <a
+                              href={selectedProject.website}
+                              target="_blank"
+                              rel="noreferrer"
+                              className="mt-5 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs font-semibold uppercase tracking-[0.18em] text-white transition-all duration-300 hover:bg-white hover:text-black"
+                            >
+                              <Globe className="h-4 w-4" />
+                              Visit Website
+                              <ArrowUpRight className="h-3.5 w-3.5" />
+                            </a>
                           ) : null}
                         </div>
                       </div>
